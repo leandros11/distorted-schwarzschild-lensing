@@ -1,0 +1,78 @@
+{
+  "r_s": 1,
+  "equator": [
+    {
+      "r": 1.01,
+      "schwarzschild_rel_error": 7.216449660063518e-15,
+      "symmetry_error": 4.179663151530004e-16,
+      "linear_coefficient": 6.181203999999967,
+      "central_coefficient": 6.181203965598002,
+      "eq8_coefficient": 6.181204000000001,
+      "full_relative_shift_plus": 0.0006183001490822626,
+      "full_relative_shift_minus": -0.0006179407172554052
+    },
+    {
+      "r": 1.5,
+      "schwarzschild_rel_error": 0.0,
+      "symmetry_error": 0.0,
+      "linear_coefficient": 18.500000000000004,
+      "central_coefficient": 18.499999999109505,
+      "eq8_coefficient": 18.5,
+      "full_relative_shift_plus": 0.0018513779784381512,
+      "full_relative_shift_minus": -0.0018486229782286312
+    },
+    {
+      "r": 2.0,
+      "schwarzschild_rel_error": 0.0,
+      "symmetry_error": 0.0,
+      "linear_coefficient": 40.00000000000001,
+      "central_coefficient": 40.00000000115023,
+      "eq8_coefficient": 40.0,
+      "full_relative_shift_plus": 0.004006201691037603,
+      "full_relative_shift_minus": -0.003993801690296284
+    },
+    {
+      "r": 5.0,
+      "schwarzschild_rel_error": 1.5543122344752192e-15,
+      "symmetry_error": 4.6259292692714864e-17,
+      "linear_coefficient": 526.0000000000003,
+      "central_coefficient": 525.9999998808296,
+      "eq8_coefficient": 526.0,
+      "full_relative_shift_plus": 0.05417924374244154,
+      "full_relative_shift_minus": -0.05099688734293317
+    },
+    {
+      "r": 10.0,
+      "schwarzschild_rel_error": 3.1086244689504383e-15,
+      "symmetry_error": 2.58631500054724e-17,
+      "linear_coefficient": 4056.0000000000064,
+      "central_coefficient": 4055.9999468925985,
+      "eq8_coefficient": 4056.0,
+      "full_relative_shift_plus": 0.5247972583459914,
+      "full_relative_shift_minus": -0.27578216724489935
+    }
+  ],
+  "horizon_limit_check": [
+    {
+      "theta": 0.3,
+      "coefficient_near_horizon": -4.954047102819148,
+      "horizon_gaussian_prediction": -4.95201368945807
+    },
+    {
+      "theta": 0.7,
+      "coefficient_near_horizon": -1.0204598789984567,
+      "horizon_gaussian_prediction": -1.019802857401447
+    },
+    {
+      "theta": 1.1,
+      "coefficient_near_horizon": 3.5319426018143494,
+      "horizon_gaussian_prediction": 3.531006703532075
+    },
+    {
+      "theta": 1.5707963267948966,
+      "coefficient_near_horizon": 6.001800120010582,
+      "horizon_gaussian_prediction": 6.0
+    }
+  ],
+  "max_linear_ricci_component": 4.59177480789956e-15
+}
