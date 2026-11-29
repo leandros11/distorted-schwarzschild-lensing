@@ -1,0 +1,17 @@
+{
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "scipy": "1.18.1",
+  "matplotlib": "3.11.1",
+  "production_curves": 9,
+  "production_boundary_samples": 96,
+  "sky_survey_rays": 1824,
+  "sky_survey_fates": {
+    "capture": 316,
+    "boundary": 1508,
+    "unresolved": 0,
+    "failed": 0
+  },
+  "max_survey_constraint": 2.8858390286361666e-09,
+  "equatorial_quadrature_rays": 15
+}

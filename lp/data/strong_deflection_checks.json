@@ -1,0 +1,20 @@
+[
+  {
+    "alpha": -0.004,
+    "analytic_abar": 1.0317369961754408,
+    "estimated_abar": 1.0317350656896107,
+    "relative_difference": -1.871102652359904e-06
+  },
+  {
+    "alpha": 0,
+    "analytic_abar": 1.0,
+    "estimated_abar": 0.999998520252013,
+    "relative_difference": -1.4797479870320984e-06
+  },
+  {
+    "alpha": 0.004,
+    "analytic_abar": 0.9715104082360423,
+    "estimated_abar": 0.971509243275243,
+    "relative_difference": -1.199123333517983e-06
+  }
+]
